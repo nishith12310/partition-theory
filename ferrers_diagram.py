@@ -49,7 +49,7 @@ def main():
     fig, (left, right) = plt.subplots(1, 2, figsize=(9, 5))
     draw_diagram(left, parts, f"Partition: {format_partition(parts)}")
     draw_diagram(right, conj, f"Conjugate: {format_partition(conj)}")
-    fig.suptitle(f"Ferrers diagram of a partition of {sum(parts)}", fontsize=16, y=1.05)
+    fig.suptitle(f"Ferrers diagram of a partition of {sum(parts)}", fontsize=16, y=0.98)
 
     fig.savefig("ferrers_diagram.png", dpi=150, bbox_inches="tight")
     plt.show()
